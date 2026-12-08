@@ -1,55 +1,40 @@
-# Licensing
+# License
 
-This dataset package uses dual licensing:
+The data files in this dataset (`skill-audits.jsonl` and
+`skill-audits.csv`) and this documentation are released under the
+**Creative Commons Attribution 4.0 International License
+(CC BY 4.0)**.
 
-## Data — CC BY 4.0
+## What this means
 
-The data files (`skill-audits.json`, `skill-audits.csv`) are licensed under the
-Creative Commons Attribution 4.0 International License (CC BY 4.0):
-https://creativecommons.org/licenses/by/4.0/
+You are free to:
 
-You are free to share and adapt the data for any purpose, including
-commercially, provided you give appropriate credit:
+- **Share** — copy and redistribute the material in any medium or
+  format.
+- **Adapt** — remix, transform, and build upon the material for any
+  purpose, even commercially.
 
-> 1VR Skill Health Checks Dataset — https://1vr.com/skills
+Under the following terms:
 
-**Why CC BY 4.0 for the data:** it is the standard license for open datasets.
-It maximizes reuse, citation and integration (the dataset's purpose) while
-keeping exactly one requirement — attribution — which preserves the citation
-loop back to 1VR and to the original skill authors. No share-alike or
-non-commercial clause is used, because either would deter the framework and
-research adoption the dataset exists to create. Note the dataset contains
-audit metadata and short factual excerpts; the skills themselves remain under
-their own authors' licenses, which this license does not cover or change.
+- **Attribution** — You must give appropriate credit, provide a link
+  to the license, and indicate if changes were made. You may do so in
+  any reasonable manner, but not in any way that suggests the licensor
+  endorses you or your use. Suggested attribution: "1VR Skill Health
+  Checks (https://1vr.com/skills), CC BY 4.0".
+- **No additional restrictions** — You may not apply legal terms or
+  technological measures that legally restrict others from doing
+  anything the license permits.
 
-## Code — MIT
+The full legal code of CC BY 4.0 is published by Creative Commons.
+This summary is not a substitute for the license text; in case of any
+conflict, the license text governs.
 
-The export tooling (`export_dataset.py`) is licensed under the MIT License:
+## Notes on third-party content
 
-```
-MIT License
-
-Copyright (c) 2026 1VR
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
-```
-
-**Why MIT for the code:** it is the least-friction license for a small utility
-script, consistent with the dataset's goal of being copied, forked and
-re-run by anyone who wants to reproduce or extend the export.
+Skill names, taglines, author names and source-platform credits in
+this dataset are factual metadata reproduced for attribution and
+research purposes; rights in the underlying skills themselves belong
+to their respective authors and are not licensed by this dataset.
+Audit tiers and signal counts are factual observations produced by
+1VR's static health-check ruleset and are provided without warranty
+of any kind.
